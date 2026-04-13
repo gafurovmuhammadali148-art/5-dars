@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 1250px;
+    margin: 0 auto;
+}
+
+.text {
+    font-family: Proxima Nova;
+    font-weight: 800;
+    font-style: Extrabold;
+    font-size: 80px;
+    line-height: 106%;
+    letter-spacing: 0%;
+    width: 500px;
+    background: linear-gradient(to right, #333333 0%, #333333 30%, #c41e1e 90%);      
+    -webkit-background-clip: text;
+    background-clip: text;      
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+.card>img {
+    width: 634px;
+    height: 578px;
+}
+
+.card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 130px;
+    margin-bottom: 130px;
+}

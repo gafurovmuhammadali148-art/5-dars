@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 1250px;
+    margin: 0 auto;
+}
+
+.card{
+    margin-top: 50px;
+
+}
+.text2{
+font-family: Proxima Nova;
+font-weight: 800;
+font-style: Extrabold;
+font-size: 80px;
+line-height: 106%;
+letter-spacing: 0%;
+width: 200px;
+}
+
+.lorem{
+    font-family: Proxima Nova;
+font-weight: 400;
+font-style: Regular;
+font-size: 32px;
+line-height: 119%;
+letter-spacing: 0%;
+width: 670px;
+margin-bottom: 30px;
+}
+.mattis{
+    font-family: Proxima Nova;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    width: 500px;
+    margin-bottom: 20px;
+    color: #555; 
+}
+
+.number>h4{
+    font-family: Proxima Nova;
+font-weight: 700;
+font-style: Bold;
+font-size: 50px;
+line-height: 85%;
+letter-spacing: 0%;
+color: rgb(85, 85, 230);
+}
+
+.numbe>p{
+font-family: Proxima Nova;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 140%;
+letter-spacing: 0%;
+
+}
+
+.number{
+    width: 200px;
+    height: 100px;
+    border-color: red;
+    border: 1px solid red;
+    text-align: center;
+    padding-top: 20px;
+}
+.numbers{
+    display: flex;
+    gap: 50px;
+}

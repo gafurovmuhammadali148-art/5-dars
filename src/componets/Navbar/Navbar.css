@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 1250px;
+    margin: 0 auto;
+}
+
+.perent_card a{
+    text-decoration: none;
+    color: #2F2F2F;
+    gap: 20px;
+}
+
+:hover.perent_card>a {
+    color: red;
+}
+
+.perent_card button {
+    width: 144px;
+    height: 50px;
+    border-radius: 12px;
+    border: none;
+    background-color: #E92129;
+    color: #FFFFFF;
+}
+:hover.perent_card button {
+    background-color: rgb(253, 94, 94);
+}
+
+.perent_card {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.perent {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
